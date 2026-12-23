@@ -40,7 +40,7 @@ from pygls.workspace import ServerTextPosition, TextDocument
 from tree_sitter import Parser, Tree
 
 from .completer import Completer
-from .linter import Linter, SchemaLinter
+from .linter import LinterBase, SchemaLinter
 from .node import NodeText
 from .utils import pprint
 
@@ -149,7 +149,7 @@ class TreeSitterLanguageServer(LanguageServer):
     def __init__(
         self,
         parser: Parser,
-        linters: tuple[Linter, ...],
+        linters: tuple[LinterBase, ...],
         completers: tuple[Completer, ...],
         *args,
         **kwargs,
@@ -160,7 +160,7 @@ class TreeSitterLanguageServer(LanguageServer):
         :param parser:
         :type parser: Parser
         :param linters:
-        :type linters: tuple[Linter, ...]
+        :type linters: tuple[LinterBase, ...]
         :param completers:
         :type completers: tuple[Completer, ...]
         :param args:
