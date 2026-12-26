@@ -1,11 +1,11 @@
 [project]
 name = "lsp-tree-sitter"
-version = "0.2.20"
+version = "0.2.21"
 description = "A library to create language servers."
 readme = "README.md"
 requires-python = ">=3.10"
 license = "GPL-3.0-or-later"
-authors = [{ name = "Wu, Zhenyu", email = "wuzhenyu@ustc.edu" }]
+authors = [{ name = "Wu Zhenyu", email = "wuzhenyu@ustc.edu" }]
 keywords = ["json schema", "language server", "tree sitter"]
 dependencies = [
   "jq>=1",
@@ -64,7 +64,7 @@ yaml = [
 ]
 
 [build-system]
-requires = ["uv_build<0.12"]
+requires = ["uv_build"]
 build-backend = "uv_build"
 
 [tool.coverage.report]
